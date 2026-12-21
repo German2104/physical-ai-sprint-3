@@ -12,8 +12,14 @@
   "final_training_mean_episode_length": 150,
   "final_training_box_target_mean": 0.8182,
   "checkpoint_filename": "model_1000.pt",
-  "checkpoint_location": "Colab runtime logs/baseline_v2; repository does not yet include checkpoint",
+  "checkpoint_location": "results/gpu/baseline_v2/model_1000.pt",
   "eval_episodes": null,
   "eval_successes": null,
-  "source": "final RSL-RL iteration and completion summary in actual Colab execution log"
+  "source": "final RSL-RL iteration and completion summary in actual Colab execution log",
+  "local_eval": {
+    "episodes": 10,
+    "successes": 10,
+    "seed": 42,
+    "device": "cpu"
+  }
 }
