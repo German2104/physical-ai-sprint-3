@@ -1,0 +1,10 @@
+--- a/train.py
++++ b/train.py
+@@ -105,6 +105,7 @@
+ 
+     cfg_dict = build_runner_cfg(raw_env.observation_size)
+     cfg_dict["seed"] = args.seed
++    cfg_dict["algorithm"]["learning_rate"] *= 0.5
+     cfg_dict["max_iterations"] = args.max_iters
+     cfg_dict["save_interval"] = args.save_interval
+ 

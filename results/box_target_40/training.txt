@@ -1,0 +1,28 @@
+Learning iteration 1000/1001
+
+                            Total steps: 2562560
+                       Steps per second: 2494
+                        Collection time: 0.671s
+                          Learning time: 0.355s
+                        Mean value loss: 185.7754
+                    Mean surrogate loss: -0.0123
+                      Mean entropy loss: -13.0418
+                            Mean reward: 704.15
+                    Mean episode length: 150.00
+                          Learning rate: 1e-05
+                        Mean policy std: 1.236
+                Mean episode box_target: 0.0603
+               Mean episode gripper_box: 0.4633
+        Mean episode no_floor_collision: 0.9801
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.2051
+--------------------------------------------------------------------------------
+                         Iteration time: 1.03s
+                           Time elapsed: 0:14:09
+                                    ETA: 0:00:00
+
+
+============================================================
+  Обучение завершено за 853 с (14.2 мин)
+  Логи и чекпоинты: logs/box_target_40
+============================================================
