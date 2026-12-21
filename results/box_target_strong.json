@@ -1,0 +1,21 @@
+{
+  "name": "box_target_strong",
+  "task": "PandaPickCube",
+  "gpu": "NVIDIA Tesla T4 (Google Colab)",
+  "seed": 1,
+  "num_envs": 4096,
+  "iterations": 1001,
+  "final_iteration_index": 1000,
+  "environment_steps": 164003840,
+  "training_duration_seconds": 1700,
+  "subprocess_wall_seconds": 1722,
+  "final_training_mean_reward": 3764.05,
+  "change": {
+    "reward_scale": "box_target",
+    "new_value": 40
+  },
+  "checkpoint_filename": "model_1000.pt",
+  "eval_episodes": null,
+  "eval_successes": null,
+  "source": "final RSL-RL iteration, duration summary, config.json, and verified checkpoint archive"
+}
