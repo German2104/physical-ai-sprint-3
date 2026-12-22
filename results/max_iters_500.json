@@ -14,5 +14,14 @@
   "checkpoint_filename": "model_499.pt",
   "eval_episodes": null,
   "eval_successes": null,
-  "source": "final RSL-RL iteration, duration summary, config.json, and verified checkpoint archive"
+  "source": "final RSL-RL iteration, duration summary, config.json, and verified checkpoint archive",
+  "local_eval": {
+    "episodes": 10,
+    "successes": 9,
+    "seed": 42,
+    "device": "cpu",
+    "grasps": 10,
+    "mean_reward": 1437.6012702345847
+  },
+  "checkpoint_location": "results/gpu/max_iters_500/model_499.pt"
 }

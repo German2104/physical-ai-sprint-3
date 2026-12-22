@@ -4,6 +4,8 @@
 
 Проверил [чекпоинт](results/gpu/baseline_v2/model_1000.pt) на CPU через `evaluate_headless.py --episodes 10 --seed 42`. Средняя награда на проверке — 1399,50. Максимальная конечная ошибка — 3.92 см при пороге 5 см. [Все 10 эпизодов](results/gpu/baseline_v2/eval_local.jsonl). Эта оценка относится к локальному симулятору.
 
+[Настройки пяти запусков, время и гипотеза](COLAB.md) · [Ноутбук для проверки метрик](analysis.ipynb)
+
 ## Обучение на Tesla T4 · локальная проверка
 
 Для каждой политики использованы одни и те же 10 эпизодов в локальном симуляторе (42–51). В таблице приведены награда на последней итерации обучения и средняя награда в стандартной среде оценки. Успех требует конечной ошибки менее 5 см. В ссылках на запуски доступны журналы по эпизодам и кривые TensorBoard.
@@ -87,7 +89,7 @@ cp train.py train_half.py
 patch train_half.py < ../tools/half.patch
 cp ../tools/evaluate_headless.py .
 # Проверка готовых моделей без переобучения
-for model in ../results/*/model_*.pt; do
+for model in ../results/gpu/*/model_*.pt ../results/*/model_*.pt; do
     python3 evaluate_headless.py "$model" --episodes 10 --seed 42
 done
 # Обучение с нуля

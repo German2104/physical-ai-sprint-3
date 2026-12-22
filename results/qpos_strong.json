@@ -17,5 +17,14 @@
   "checkpoint_filename": "model_1000.pt",
   "eval_episodes": null,
   "eval_successes": null,
-  "source": "final RSL-RL iteration, duration summary, config.json, and verified checkpoint archive"
+  "source": "final RSL-RL iteration, duration summary, config.json, and verified checkpoint archive",
+  "local_eval": {
+    "episodes": 10,
+    "successes": 0,
+    "seed": 42,
+    "device": "cpu",
+    "grasps": 0,
+    "mean_reward": 106.78923420906067
+  },
+  "checkpoint_location": "results/gpu/qpos_strong/model_1000.pt"
 }

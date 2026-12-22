@@ -20,6 +20,8 @@
     "episodes": 10,
     "successes": 10,
     "seed": 42,
-    "device": "cpu"
+    "device": "cpu",
+    "grasps": 10,
+    "mean_reward": 1399.4968774080276
   }
 }
