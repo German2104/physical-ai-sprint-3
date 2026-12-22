@@ -19,5 +19,11 @@
     "grasps": 10,
     "mean_reward": 1419.3257482528686
   },
-  "checkpoint_location": "results/gpu/learning_rate_half/model_1000.pt"
+  "checkpoint_location": "results/gpu/learning_rate_half/model_1000.pt",
+  "eval_episodes": 10,
+  "eval_successes": 10,
+  "eval_device": "cuda:0",
+  "eval_seed": 42,
+  "eval_mean_reward": 1508.79,
+  "eval_grasps": 10
 }

@@ -15,8 +15,8 @@
     "new_value": 30
   },
   "checkpoint_filename": "model_1000.pt",
-  "eval_episodes": null,
-  "eval_successes": null,
+  "eval_episodes": 10,
+  "eval_successes": 0,
   "source": "final RSL-RL iteration, duration summary, config.json, and verified checkpoint archive",
   "local_eval": {
     "episodes": 10,
@@ -26,5 +26,9 @@
     "grasps": 0,
     "mean_reward": 106.78923420906067
   },
-  "checkpoint_location": "results/gpu/qpos_strong/model_1000.pt"
+  "checkpoint_location": "results/gpu/qpos_strong/model_1000.pt",
+  "eval_device": "cuda:0",
+  "eval_seed": 42,
+  "eval_mean_reward": 106.82,
+  "eval_grasps": 0
 }

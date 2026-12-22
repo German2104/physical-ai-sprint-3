@@ -12,8 +12,8 @@
   "final_training_mean_reward": 1265.5,
   "initial_learning_rate": 0.001,
   "checkpoint_filename": "model_499.pt",
-  "eval_episodes": null,
-  "eval_successes": null,
+  "eval_episodes": 10,
+  "eval_successes": 8,
   "source": "final RSL-RL iteration, duration summary, config.json, and verified checkpoint archive",
   "local_eval": {
     "episodes": 10,
@@ -23,5 +23,9 @@
     "grasps": 10,
     "mean_reward": 1437.6012702345847
   },
-  "checkpoint_location": "results/gpu/max_iters_500/model_499.pt"
+  "checkpoint_location": "results/gpu/max_iters_500/model_499.pt",
+  "eval_device": "cuda:0",
+  "eval_seed": 42,
+  "eval_mean_reward": 1430.68,
+  "eval_grasps": 10
 }
