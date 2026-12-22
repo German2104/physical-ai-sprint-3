@@ -1,0 +1,11 @@
+{"episode": 1, "reward": 1509.5045421123505, "grasp": true, "success": true, "final_distance": 0.01120555620279217}
+{"episode": 2, "reward": 593.8784883618355, "grasp": true, "success": false, "final_distance": 0.1430328563006909}
+{"episode": 3, "reward": 1535.066782295704, "grasp": true, "success": true, "final_distance": 0.005093202304407639}
+{"episode": 4, "reward": 1275.5857216715813, "grasp": true, "success": true, "final_distance": 0.03719157862170196}
+{"episode": 5, "reward": 1612.0837315917015, "grasp": true, "success": true, "final_distance": 0.006225726751723837}
+{"episode": 6, "reward": 1646.4650671482086, "grasp": true, "success": true, "final_distance": 0.0025173800348474813}
+{"episode": 7, "reward": 1509.6998925805092, "grasp": true, "success": true, "final_distance": 0.002864431709827374}
+{"episode": 8, "reward": 1369.0305116772652, "grasp": true, "success": true, "final_distance": 0.025955400058951944}
+{"episode": 9, "reward": 1537.5591863393784, "grasp": true, "success": true, "final_distance": 0.01494541711487332}
+{"episode": 10, "reward": 1604.3835587501526, "grasp": true, "success": true, "final_distance": 0.005186942754388932}
+{"mean_reward": 1419.3257482528686, "grasps": 10, "successes": 9, "episodes": 10}

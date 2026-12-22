@@ -1,0 +1,14 @@
+{
+  "name": "learning_rate_half",
+  "task": "PandaPickCube",
+  "gpu": "NVIDIA Tesla T4 (Google Colab)",
+  "seed": 1,
+  "num_envs": 4096,
+  "iterations": 1001,
+  "final_iteration_index": 1000,
+  "environment_steps": 164003840,
+  "training_duration_seconds": 1929,
+  "final_training_mean_reward": 1399.69,
+  "initial_learning_rate": 0.0005,
+  "checkpoint_filename": "model_1000.pt"
+}
